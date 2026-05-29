@@ -13,9 +13,7 @@ const geistMono = Geist_Mono({
 
 export const metadata = {
   title: "AI Resume Builder",
-  description: "Generate a professional, ATS-optimized resume in seconds
-
-",
+  description: "Generate a professional, ATS-optimized resume in seconds",
 };
 
 export default function RootLayout({ children }) {
